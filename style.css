@@ -1,0 +1,210 @@
+
+@font-face {
+  font-family: 'Aristotelica'; /* Nombre de la fuente */
+  src: url('/fonts/Aristotelica/AristotelicaSmallCaps-Regular.ttf') format('truetype'); /* Ruta al archivo y formato */
+  font-family: 'Typewriter';
+  src: url('/fonts/jmh_typewriter/JMH\ Typewriter.ttf');
+
+}
+body{
+    background-color: rgba(252, 249, 249, 0.76);
+    font-family: Typewriter;
+    max-height: 100vh;
+    color: black;
+}
+label{
+    font-size: 1.3rem;
+    margin: 1%;
+    text-decoration: underline;
+    font-weight: bold;
+}
+ul{
+    list-style: none;
+    margin: 10vh 0 10vh 0;
+}
+.contenedorSidebar{
+    display: inline-flex;
+    display: inline-flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 6vw;
+    width: 6vw;
+    border-right: 1px solid rgba(59, 59, 59, 0.082);
+    
+}
+
+.imagen{
+    width:30px ;
+    height: 30px;
+    margin: 5vh 0 -1vh -1vw;
+    display: block;
+}
+
+.contenedorLi{
+    width: 7vw;
+    height: 10vh;
+    padding-left: 0;
+    box-sizing: border-box;
+    
+}
+
+.imagen{
+    width:30px ;
+    height: 30px;
+    margin: 5vh 0 -1vh -1vw;
+    display: block;
+}
+
+.contenedorLi{
+    width: 7vw;
+    height: 10vh;
+    padding-left: 0;
+    box-sizing: border-box;
+}
+
+.imagen{
+    width:30px ;
+    height: 30px;
+    margin: 5vh 0 -1vh -1vw;
+    display: block;
+}
+li{
+    font-size: 0.9rem;
+    text-indent: -20px;
+    margin: 2vh 0 2vh 0;
+    color: brown;
+
+}
+.calendarioDeMierda{
+    margin-left: -1vw;
+}
+.guardarDeMierda{
+    margin-left: -0.5vw;
+}
+
+
+
+
+.contenedorPrincipal{
+    position: relative;
+    top: -103vh;
+    left: 6vw;
+    background-color: rgb(234, 247, 234);
+    width: 94vw;
+    height: 110vh;
+}
+
+
+.barraTareas{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    top: 10%;
+    left: 10%;
+    width: 70vw;
+    height: 8vh;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+}
+.iconoTarea{
+    width: 25px;
+    height: 25px;
+    margin-top: 2vh;
+    display: inline;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 2vw;
+}
+.accionTarea{
+    cursor: pointer;
+    display: inline;
+    margin-left: 1vw;
+}
+
+
+
+/**************************************************************************************************/
+/*****************************ESTILO DE LA VENTANA DE NUEVAS TAREAS********************************/
+.ventanaNuevaTarea{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    width:42vw;
+    height: 56vh;
+    top:9vh;
+    left: 20vw;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: block;
+}
+.ventanaNuevaTarea.hidden{
+   display: none;
+}
+
+#prioridad{
+    display: block;
+    font-family: Typewriter;
+}
+#nombreTarea{
+    font-family: Typewriter;
+    display: block;
+}
+textarea{
+    display: block;
+    resize: none;  
+    border-radius: 10px;
+    font-size: 1rem;
+    min-width: 37.8vw;
+    font-family: Typewriter;
+}
+
+#fechaHoraTarea{
+    display: block;
+}
+.inputTarea{
+    margin: 1% 0 3% 1%;
+}
+.inputTarea.nombre{
+    width: 90%;
+    height: 3vh;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+.inputTarea.select{
+    width: 91%;
+    height: 3.8vh;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+.inputTarea.fecha{
+    width: 90%;
+    height: 3.8vh;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+
+}
+.botonAceptar{
+    margin: 1% 15% 0 25%;
+    width: 8vw;
+    height: 3vh;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    font-weight: bold;
+}
+.botonCancelar{
+    margin: 1% 10% 0 1%;
+    width: 8vw;
+    height: 3vh;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    font-weight: bold;
+}
+
+
+/**************************************************************************************************/
+/**************************************************************************************************/
