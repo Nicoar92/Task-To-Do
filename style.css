@@ -125,7 +125,7 @@ li{
 
 /**************************************************************************************************/
 /*****************************ESTILO DE LA VENTANA DE NUEVAS TAREAS********************************/
-.ventanaNuevaTarea{
+/* .ventanaNuevaTarea{
     position: relative;
     background-color: rgb(255, 255, 255);
     width:42vw;
@@ -135,6 +135,21 @@ li{
     border: 2px solid black;
     border-radius: 5px;
     display: block;
+}
+*/
+
+.ventanaNuevaTarea {
+    position: fixed; /* Cambiar a fixed para centrar mejor */
+    background-color: rgb(255, 255, 255);
+    width: min(80%, 600px); /* Máximo 600px, mínimo 80% */
+    min-height: 40vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    border: 2px solid black;
+    border-radius: 5px;
+    display: block;
+    padding: 20px;
 }
 .ventanaNuevaTarea.hidden{
    display: none;
@@ -186,7 +201,6 @@ textarea{
     font-family: Typewriter;
     border-radius: 10px;
     margin-bottom: 3%;
-
 }
 .botonAceptar{
     margin: 1% 15% 0 25%;
@@ -208,3 +222,57 @@ textarea{
 
 /**************************************************************************************************/
 /**************************************************************************************************/
+
+@media (max-width: 1360px) {
+    textarea{
+    display: block;
+    resize: none;  
+    border-radius: 10px;
+    font-size: 1.1rem;
+    min-width: 43vw;
+    font-family: Typewriter;
+}
+.inputTarea.nombre{
+    width: 97%;
+    height: 3%;
+    font-size: 1.2rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+.inputTarea.select{
+    width: 98%;
+    height: 3%;
+    font-size: 1.2rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+.inputTarea.fecha{
+    width: 97%;
+    height: 3%;
+    font-size: 1.2rem;
+    font-family: Typewriter;
+    border-radius: 10px;
+    margin-bottom: 3%;
+}
+.botonAceptar{
+    margin: 1% 15% 0 25%;
+    width: 8vw;
+    height: 5%;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    font-weight: bold;
+
+}
+.botonCancelar{
+    margin: 1% 10% 0 1%;
+    width: 8vw;
+    height: 5%;
+    font-size: 1.1rem;
+    font-family: Typewriter;
+    font-weight: bold;
+}
+
+
+}
