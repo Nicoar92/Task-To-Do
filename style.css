@@ -168,7 +168,7 @@ textarea{
     resize: none;  
     border-radius: 10px;
     font-size: 1rem;
-    min-width: 37.8vw;
+    min-width: 30.3vw;
     font-family: Typewriter;
 }
 
@@ -179,7 +179,7 @@ textarea{
     margin: 1% 0 3% 1%;
 }
 .inputTarea.nombre{
-    width: 90%;
+    width: 97%;
     height: 3vh;
     font-size: 1.1rem;
     font-family: Typewriter;
@@ -187,7 +187,7 @@ textarea{
     margin-bottom: 3%;
 }
 .inputTarea.select{
-    width: 91%;
+    width: 98.5%;
     height: 3.8vh;
     font-size: 1.1rem;
     font-family: Typewriter;
@@ -195,7 +195,7 @@ textarea{
     margin-bottom: 3%;
 }
 .inputTarea.fecha{
-    width: 90%;
+    width: 97%;
     height: 3.8vh;
     font-size: 1.1rem;
     font-family: Typewriter;
@@ -203,7 +203,7 @@ textarea{
     margin-bottom: 3%;
 }
 .botonAceptar{
-    margin: 1% 15% 0 25%;
+    margin: 1% 15% 0 15%;
     width: 8vw;
     height: 3vh;
     font-size: 1.1rem;
